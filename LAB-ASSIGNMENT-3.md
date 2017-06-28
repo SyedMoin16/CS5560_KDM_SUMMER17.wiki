@@ -143,3 +143,135 @@ Output:
 (the rocky,0.5108256237659907)
 
 (rocky brook,0.5108256237659907)
+
+***
+
+**2.In Class Question**
+
+**Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words**
+
+**a.Try without NLP**
+
+Code:
+
+![withoutNLP](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%203/documentation/2_1withoutNLP.JPG)
+
+Output:
+
+Synonyms for John:
+
+dog 6.380080398033057E-4
+
+park 5.172858663396528E-4
+
+in 5.087652541175444E-4
+
+The 4.692270897133099E-4
+
+rocky 3.437118454735725E-4
+
+Synonyms for caught:
+
+bear 6.798945591665026E-4
+
+dog 6.185775640231738E-4
+
+﻿The 4.299925528788974E-4
+
+
+
+**b.Try with Lemmatization**
+
+Code:
+
+![withlemma](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%203/documentation/2_2qwithlemma.JPG)
+
+Output:
+
+Synonyms for Fine:
+
+The 8.713233708040252E-4
+
+John 5.456893775785099E-4
+
+started 3.3536475137531396E-4
+
+fish 3.013059033037166E-4
+
+John. 2.1825895982814292E-4
+
+Synonyms for Park:
+
+The 4.6677654687335E-4
+
+John 4.3175463488619956E-4
+
+caught 2.928778318369419E-4
+
+brook. 2.6030819920509193E-4
+
+
+**c.Try with NGrams**
+
+![ngram](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%203/documentation/2_3qNgram.JPG)
+
+Output of data Set:
+
+![ngram](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%203/documentation/ngram.JPG)
+
+***
+
+**3.Take home QuestionCreate a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 2. Question Answering system should be able to enrich the questions and answers based TF-IDF, W2V and N-Gram approaches.**
+
+
+Storing the dataset after performing TF-IDF 👍 
+
+Code:
+
+![code](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%203/documentation/removingStopwords.JPG)
+
+Output file saved after removing stop words:
+
+![outputfile](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%203/documentation/outputOfFile.JPG)
+
+Question and Answering based on the above output file:
+
+1Q) Who?
+
+![3q](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%203/documentation/3_1qwho.JPG)
+
+Output:
+
+![3a](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%203/documentation/3_1a.JPG)
+
+2Q)
+
+![3_2q](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%203/documentation/3_2qwhere.JPG)
+
+Output:
+
+![3_2a](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%203/documentation/3_2a.JPG)
+
+3Q)
+
+![3_3q](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%203/documentation/3_3qWhat.JPG)
+
+Output:
+
+![3-3a](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%203/documentation/3a.JPG)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
