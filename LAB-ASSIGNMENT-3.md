@@ -6,7 +6,7 @@
 
 **1.In Class Question Generate the output (changes or transformations in the data) manually when the following tasks are applied on the input text. Show your output in details.**
 
-**Input: **
+**Input:**
 
 **Doc#1: The dog saw John in the park**
 
