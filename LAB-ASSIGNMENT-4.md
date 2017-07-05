@@ -13,14 +13,97 @@ Output:
 
 **b.Extract Semantic Meaning using ConceptNet**
 
+Code:
 
+![1_2q](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/1_2q.JPG)
+
+Output:
+
+![1_2a](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/1_2a.JPG)
 
 **c.Extract Synonyms using WordNet**
+
+Code:
+
+![1_3q](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/1_3q.JPG)
+
+Output:
+
+![1_3a](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/1_3a.JPG)
 
 **d.Group the Data into LDA in below given pipeline and compare results**
 
 **i.Data=>LDA**
+
+code:
+
+![4_1q](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/4_1q.JPG)
+
+output:
+
+![4_1a](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/4_1a.JPG)
+
 **ii.Data=> NLP =>LDA**
+
+Code:
+
+![4_2q](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/4_2q.JPG)
+
+Output:
+
+![4_2a](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/4_2a.JPG)
+
 **iii.Data=>NLP=>StopWord=>LDA**
+
+Code:
+
+![4_3q](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/4_3q.JPG)
+
+Output:
+
+![4_3a](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/4_3a.JPG)
+
 **iv.Data=>NLP=>StopWord=>TFIDF=>LDA**
+
+Code:
+
+![4_4q](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/4_4q.JPG)
+
+output:
+
+![4_4a](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/4_4a.JPG)
+
 **Report your insights on each of the task.**
+
+***
+
+**2.Take home QuestionCreate a simple question answering system as an extension of the dataset and tasks done in (1).Continuation from Tutorial 3.**
+
+Applied the openIE on the dataset and taken questions from the command line and applied the NLP on the questions and then extracted the relevant answers according to the openIE triplets.
+
+![qna](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%202/documentation/QndA.JPG)
+
+Question1:How?
+
+![howq](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/HowQ.JPG)
+
+Answer:
+
+![howA](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/howA.JPG)
+
+Question2:What?
+
+![whatQ](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/whatQ.JPG)
+
+Answer:
+
+![whatA](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/whatA.JPG)
+
+Question3:Who?
+
+![whoq](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/whoQ.JPG)
+
+Answer:
+
+![whoa](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%204/documentation/whoA.JPG)
+
