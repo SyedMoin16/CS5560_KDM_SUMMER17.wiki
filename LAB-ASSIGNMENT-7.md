@@ -53,6 +53,8 @@
 **b.Stanford data https://rajpurkar.github.io/SQuAD-explorer/**
 **c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test datacontains 1,874 questions that are unlabeled). **
 
+Ontologu for BBC Sports Dataset
+
 ![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-1.JPG)
 
 ![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-1-2.JPG)
@@ -65,7 +67,11 @@
 
 **ii.Automatically create a set of individuals and  triplets from your dataset based on classes and properties in your ontology**
 
+Individuals
+
 ![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-4.PNG)
+
+Triplets
 
 ![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-5.PNG)
 
