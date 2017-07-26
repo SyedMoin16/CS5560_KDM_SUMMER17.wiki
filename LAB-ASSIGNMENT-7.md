@@ -43,3 +43,45 @@
 **vi.Visualize ontologies and report about your results/observations fromthe steps 1-5**
 
 ![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/1-6.JPG)
+
+***
+
+**2.Take Home Question**
+
+**i.Design your own ontology (classes, hierarchy, object and data properties) based on two datasets from the following datasets**
+**a.Your own data**
+**b.Stanford data https://rajpurkar.github.io/SQuAD-explorer/**
+**c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test datacontains 1,874 questions that are unlabeled). **
+
+![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-1.JPG)
+
+![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-1-2.JPG)
+
+![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-1-3.JPG)
+
+![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-1-4.JPG)
+
+![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-visual.JPG)
+
+**ii.Automatically create a set of individuals and  triplets from your dataset based on classes and properties in your ontology**
+
+![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-4.PNG)
+
+![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-5.PNG)
+
+**iii.Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping questions to DL queries. Report the results**
+
+GUI representation for extracting question and answer 
+
+![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-17.PNG)
+
+![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-18.PNG)
+
+![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-19.PNG)
+
+![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-20.PNG)
+
+![](https://github.com/SyedMoin16/CS5560_KDM_SUMMER17/blob/master/KDM/LAB%20Assignments/LAB%207/documentation/2-21.PNG)
+
+
+
